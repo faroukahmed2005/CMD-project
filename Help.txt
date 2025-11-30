@@ -1,0 +1,8 @@
+help: to show all command
+exit: to close the cmd 
+clear: to clear the cmd 
+date: get current date
+time: get current time
+print: takes string or numbers and represent it on screen 
+calc: format <num1> <op> <num2> , op: + - * /  
+game: this is a wordle guess game 
